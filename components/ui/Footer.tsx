@@ -242,21 +242,22 @@ export default function Footer() {
             ©2026 Все права защищены
           </h2>
         </div>
-      </div>
-      <div className="flex justify-center items-center shrink-0 ">
-        <a
-          href="https://hanzo23.vercel.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            src="/ByHanzo.webp"
-            alt="Hanzo"
-            width={100}
-            height={100}
-            className="w-25 pb-13 drop-shadow-lg"
-          />
-        </a>
+        <div className="flex justify-center items-center shrink-0 ">
+          <a
+            href="https://frontend-dev-my.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {/* <h1 className="text-zinc-200 text-sm">Frontend Developer</h1> */}
+            <Image
+              src="/ByHanzo.webp"
+              alt="Frontend Developer"
+              width={50}
+              height={50}
+              className="w-20 h-auto object-contain drop-shadow-lg"
+            />
+          </a>
+        </div>
       </div>
     </div>
   );
